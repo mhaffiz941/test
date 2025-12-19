@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Gerai Kosong</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input, select, button {
+      width: 100%; padding: 10px; margin: 5px 0;
+    }
+    .gerai { border: 1px solid #ccc; padding: 10px; margin-top: 10px; }
+  </style>
+</head>
+
+<body>
+
+<h2>Sistem Pengurusan Gerai</h2>
+
+<h3>Tambah Gerai</h3>
+<input id="no" placeholder="No Gerai">
+<input id="lokasi" placeholder="Lokasi">
+<select id="status">
+  <option value="Beroperasi">Beroperasi</option>
+  <option value="Kosong">Kosong</option>
+</select>
+
+<button onclick="tambahGerai()">Simpan Gerai</button>
+
+<hr>
+
+<button onclick="paparSemua()">Papar Semua Gerai</button>
+<button onclick="paparKosong()">Papar Gerai Kosong</button>
+
+<div id="output"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
